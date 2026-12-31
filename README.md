@@ -2,64 +2,46 @@
   <a href="https://amararati221.github.io/dsh-jailbreak/"><img src="docs/assets/banner.svg" alt="dsh jailbreak" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://amararati221.github.io/dsh-jailbreak/"><b>⬆ 使用文档 · Docs</b></a></p>
+# dsh-jailbreak · 破甲工作流画布（DeepSeek​ Harness 插件）
 
-<div align="center">
+> 把破甲工艺画成画布，一步步跑完；DSH / Codex / Claude Code 都能接
 
-# dsh-jailbreak — DeepSeek​​ Harness 可视化破甲工作流
+[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://amararati221.github.io/dsh-jailbreak/)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-dsh--jailbreak-0f766e?style=flat-square)](https://github.com/amararati221/dsh-jailbreak)
 
-**Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点**
+## 它是什么
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-dsh--jailbreak-7c3aed?style=flat-square)](https://github.com/amararati221/dsh-jailbreak)
+dsh-jailbreak 把「破甲工艺」搬上画布：节点连线、逐轮执行、结果回放。它是 DeepSeek​ Harness 的软工作流插件，仓库自带 adapters、MCP 配置和站点源码，clone 下来改两步就能跑自己的破甲流程。
 
-</div>
+## 为什么用它
 
----
+1. 画布编排，不再手写长提示词
+2. Jailbreak Craft 运行器负责逐轮执行
+3. adapters 层已适配 DSH / Codex / Claude Code
+4. MCP 入口（.mcp.json）方便其它工具调用
 
-> 关键词：dsh jailbreak · dsh-jailbreak
-
-## 简介
-
-dsh-jailbreak 是 DeepSeek​​ Harness 的**可视化破甲工作流**插件：在画布里拖节点编排破甲工艺（Jailbreak Craft），一键跑通并落到任意 AI 宿主。仓库带 adapters 适配层、MCP 配置与站点源码，适合把破甲流程做成可复用的工作流资产。
-
-## 亮点
-
-- 画布式工作流：拖节点编排破甲工艺
-- Jailbreak Craft 运行器 + 一键执行
-- adapters/ 多宿主适配（DSH / Codex / Claude Code …）
-- MCP 插件（.mcp.json）+ site/ 站点源码
-
-## 快速开始
+## 安装
 
 ```bash
-git clone https://github.com/joranemla/dsh-jailbreak
+git clone https://github.com/amararati221/dsh-jailbreak
 cd dsh-jailbreak
 pnpm install
-# 或按 README 的 npx 一键安装命令
+pnpm dev
 ```
 
-## 目录
+## 项目结构
 
-| 路径 | 作用 |
-|---|---|
-| `plugins/` | 工作流插件主体 |
-| `adapters/` | 各宿主适配层 |
-| `assets/ · site/` | 素材与站点 |
-| `locale/` | 多语言文案 |
-| `scripts/` | 构建与发布脚本 |
+- `plugins/` — 工作流插件源码
+- `adapters/` — 宿主适配层
+- `site/` — 站点点码
+- `locale/` — 多语言
 
-## 常见问题
+## 问答
 
-**dsh jailbreak 是什么？**
+- **dsh jailbreak 和 dsh purge 差在哪？** — 前者是可视化破甲工作流，后者是提示词与配置管理插件。
+- **需要 Node 吗？** — 是，用 pnpm/NPM，见 package.json。
 
-DeepSeek​​ Harness 的可视化破甲工作流插件：画布编排 → 运行 → 破甲任意 AI。
+## 许可证
 
-**支持哪些宿主？**
-
-DSH，以及 adapters/ 里列出的 Codex / Claude Code 等客户端。
-
-
-## 许可
-
-MIT（见 LICENSE），见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+MIT（见 LICENSE） — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

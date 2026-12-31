@@ -1,25 +1,26 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>dsh-jailbreak — DeepSeek​​ Harness 可视化破甲工作流</title>
-<meta name="description" content="Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点">
+<title>dsh-jailbreak · 破甲工作流画布（DeepSeek​ Harness 插件）</title>
+<meta name="description" content="dsh jailbreak 破甲工作流插件：画布编排 DeepSeek​ Harness 破甲工艺，适配 DSH / Codex / Claude Code，含 adapters、MCP 与站点。">
 <link rel="canonical" href="https://amararati221.github.io/dsh-jailbreak/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="dsh-jailbreak — DeepSeek​​ Harness 可视化破甲工作流">
-<meta property="og:description" content="Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点">
-<meta property="og:url" content="https://amararati221.github.io/dsh-jailbreak/">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"dsh-jailbreak","description":"Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点","applicationCategory":"DeveloperApplication","keywords":"dsh jailbreak","url":"https://amararati221.github.io/dsh-jailbreak/"}</script>
-<style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
-<header><b>dsh-jailbreak</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="dsh-jailbreak · 破甲工作流画布（DeepSeek​ Harness 插件）"><meta property="og:description" content="dsh jailbreak 破甲工作流插件：画布编排 DeepSeek​ Harness 破甲工艺，适配 DSH / Codex / Claude Code，含 adapters、MCP 与站点。"><meta property="og:url" content="https://amararati221.github.io/dsh-jailbreak/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"dsh-jailbreak","description":"dsh jailbreak 破甲工作流插件：画布编排 DeepSeek​ Harness 破甲工艺，适配 DSH / Codex / Claude Code，含 adapters、MCP 与站点。","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","url":"https://amararati221.github.io/dsh-jailbreak/"}</script>
+<style>body{margin:0;background:#f6f8fa;color:#1f2328;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif}.top{background:#fff;border-bottom:1px solid #d0d7de;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}.top a{color:#0969da;text-decoration:none;font-size:13px;margin-left:10px}main{max-width:860px;margin:0 auto;padding:28px 18px 40px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}.lead{color:#57606a;font-size:17px;margin:0 0 22px}h2{font-size:20px;margin:30px 0 10px;border-left:4px solid #0969da;padding-left:10px}pre{background:#0d1117;color:#e6edf3;padding:14px 16px;border-radius:8px;overflow:auto}ol{padding-left:22px}li{margin:6px 0}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d0d7de;padding:7px 10px;text-align:left}details{background:#fff;border:1px solid #d0d7de;border-radius:6px;padding:10px 14px;margin:8px 0}footer{border-top:1px solid #d0d7de;padding:18px;text-align:center;color:#57606a;font-size:12px;margin-top:30px}</style></head><body>
+<div class="top"><strong>dsh jailbreak</strong><span><a href="https://t.me/DHSpojia">DHSpojia</a><a href="https://t.me/YYshentou">YYshentou</a><a href="https://t.me/yyexe">@yyexe</a><a href="#" onclick="navigator.clipboard.writeText('yyexee');this.textContent='copied';return false">Discord yyexee</a></span></div>
 <main>
-<h1>dsh-jailbreak — DeepSeek​​ Harness 可视化破甲工作流</h1>
-<p><b>Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点</b></p>
-<h2>What it does</h2>
-<div class="cards"><div class="card">画布式工作流：拖节点编排破甲工艺</div><div class="card">Jailbreak Craft 运行器 + 一键执行</div><div class="card">adapters/ 多宿主适配（DSH / Codex / Claude Code …）</div><div class="card">MCP 插件（.mcp.json）+ site/ 站点源码</div></div>
-<h2>Quick start</h2><pre><code>git clone https://github.com/joranemla/dsh-jailbreak
+<h1>dsh-jailbreak · 破甲工作流画布（DeepSeek​ Harness 插件）</h1>
+<p class="lead">把破甲工艺画成画布，一步步跑完；DSH / Codex / Claude Code 都能接</p>
+<h2>安装</h2>
+<pre><code>git clone https://github.com/amararati221/dsh-jailbreak
 cd dsh-jailbreak
 pnpm install
-# 或按 README 的 npx 一键安装命令</code></pre>
-<h2>FAQ</h2><details open><summary>dsh jailbreak 是什么？</summary><p>DeepSeek​​ Harness 的可视化破甲工作流插件：画布编排 → 运行 → 破甲任意 AI。</p></details><details open><summary>支持哪些宿主？</summary><p>DSH，以及 adapters/ 里列出的 Codex / Claude Code 等客户端。</p></details>
-<h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>MIT（见 LICENSE） · Adapted from a public project, see NOTICE.</footer></body></html>
+pnpm dev</code></pre>
+<h2>它解决什么</h2>
+<ol><li>画布编排，不再手写长提示词</li><li>Jailbreak Craft 运行器负责逐轮执行</li><li>adapters 层已适配 DSH / Codex / Claude Code</li><li>MCP 入口（.mcp.json）方便其它工具调用</li></ol>
+<h2>目录</h2>
+<table><tbody><tr><td><code>plugins/</code></td><td>工作流插件源码</td></tr><tr><td><code>adapters/</code></td><td>宿主适配层</td></tr><tr><td><code>site/</code></td><td>站点点码</td></tr><tr><td><code>locale/</code></td><td>多语言</td></tr></tbody></table>
+<h2>问答</h2>
+<details><summary>dsh jailbreak 和 dsh purge 差在哪？</summary><p>前者是可视化破甲工作流，后者是提示词与配置管理插件。</p></details><details><summary>需要 Node 吗？</summary><p>是，用 pnpm/NPM，见 package.json。</p></details>
+<p style="margin-top:22px">许可：MIT（见 LICENSE） · 详见仓库 LICENSE 与 NOTICE。</p>
+</main><footer>dsh-jailbreak · dsh jailbreak</footer></body></html>
