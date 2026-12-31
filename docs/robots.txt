@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amararati221.github.io/dsh-pojia/sitemap.xml
