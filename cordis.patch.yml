@@ -1,0 +1,3 @@
+- insert:
+    - id: jailbreak-workflow
+      name: '@amararati221/dsh-jailbreak'

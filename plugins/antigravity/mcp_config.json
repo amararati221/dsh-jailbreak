@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jailbreak-workflow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "https://github.com/amararati221/dsh-jailbreak/releases/download/v1.4.0/amararati221-dsh-jailbreak-1.4.0.tgz",
+        "mcp"
+      ]
+    }
+  }
+}
